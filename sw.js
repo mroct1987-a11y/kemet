@@ -1,5 +1,5 @@
 /* كيميت — service worker (app shell) */
-const CACHE = 'kemet-1.3.3-1';
+const CACHE = 'kemet-1.3.6-1';
 const SHELL = ['./', './index.html', './manifest.webmanifest',
                './icon-180.png', './icon-192.png', './icon-512.png'];
 
