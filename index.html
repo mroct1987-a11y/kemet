@@ -579,6 +579,15 @@ body.pg-home .bottom .credit-text{display:block}
 
 </style>
 <style>.qtext[lang=fr],.detail-q[lang=fr]{text-align:left;white-space:pre-line;overflow-wrap:anywhere}</style>
+
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="كيميت">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
 </head>
 <body>
 <header class="topbar" id="topbar" hidden>
@@ -4617,5 +4626,13 @@ body.kx-notab #bottom{display:none!important}
 </script>
 
 <!--KX-EXTRA-END-->
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
